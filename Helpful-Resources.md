@@ -1,9 +1,27 @@
 [United Van Lines](https://www.unitedvanlines.com/newsroom/movers-study-2020)
 
-[United Van Lines](https://www.unitedvanlines.com/newsroom/movers-study-2020)
+[Atlas Van Lines](https://www.atlasvanlines.com/migration-patterns/archives)
 
-[United Van Lines](https://www.unitedvanlines.com/newsroom/movers-study-2020)
+[northAmerican Moving Services](https://www.northamerican.com/moving-resources)
 
-[United Van Lines](https://www.unitedvanlines.com/newsroom/movers-study-2020)
+[Census County to County Migration](https://www.census.gov/topics/population/migration/guidance/county-to-county-migration-flows.html)
 
-[United Van Lines](https://www.unitedvanlines.com/newsroom/movers-study-2020)
+[Migration Data Hub](https://www.migrationpolicy.org/programs/migration-data-hub)
+
+[Tableau Map Example](https://public.tableau.com/app/profile/mpi.data.hub/viz/U_S_ImmigrantPopulationbyMetropolitanArea_2015/Dashboard2)
+
+[Census Map example](https://flowsmapper.geo.census.gov/map.html)
+
+[IRS Migration Data](https://www.irs.gov/statistics/soi-tax-stats-migration-data)
+
+[Flow Maps Article example](https://community.esri.com/t5/applications-prototype-lab-blog/distributive-flow-maps-for-pro/ba-p/903862)
+
+[Migration data example for making maps](https://urbanobservatory.maps.arcgis.com/apps/Cascade/index.html?appid=832d059f4cf4495995a38d2c0ac69731)
+
+["Esri" a product that can be used for GIS maps](https://www.esri.com/en-us/home)
+
+[UN International Migrant data](https://www.un.org/development/desa/pd/content/international-migrant-stock)
+
+[Migration Data Portal](https://www.migrationdataportal.org/regional-data-overview/migration-data-northern-america)
+
+[Census State to State Migration Data](https://www.census.gov/data/tables/time-series/demo/geographic-mobility/state-to-state-migration.html)
