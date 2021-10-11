@@ -1,18 +1,29 @@
-[United Van Lines](https://www.unitedvanlines.com/newsroom/movers-study-2020)
+# Moving Companies Data:
 
-[Atlas Van Lines](https://www.atlasvanlines.com/migration-patterns/archives)
+* [United Van Lines](https://www.unitedvanlines.com/newsroom/movers-study-2020)
 
-[northAmerican Moving Services](https://www.northamerican.com/moving-resources)
+* [Atlas Van Lines](https://www.atlasvanlines.com/migration-patterns/archives)
 
-[Census County to County Migration](https://www.census.gov/topics/population/migration/guidance/county-to-county-migration-flows.html)
+* [northAmerican Moving Services](https://www.northamerican.com/moving-resources)
 
+# Census Data:
+
+* [Census County to County Migration](https://www.census.gov/topics/population/migration/guidance/county-to-county-migration-flows.html)
+
+* [Census State to State Migration Data](https://www.census.gov/data/tables/time-series/demo/geographic-mobility/state-to-state-migration.html)
+
+# IRS Data:
+
+* [IRS Migration Data](https://www.irs.gov/statistics/soi-tax-stats-migration-data)
+
+# Example of Maps:
+
+* [Tableau Map Example](https://public.tableau.com/app/profile/mpi.data.hub/viz/U_S_ImmigrantPopulationbyMetropolitanArea_2015/Dashboard2)
+
+* [Census Map example](https://flowsmapper.geo.census.gov/map.html)
+
+* 
 [Migration Data Hub](https://www.migrationpolicy.org/programs/migration-data-hub)
-
-[Tableau Map Example](https://public.tableau.com/app/profile/mpi.data.hub/viz/U_S_ImmigrantPopulationbyMetropolitanArea_2015/Dashboard2)
-
-[Census Map example](https://flowsmapper.geo.census.gov/map.html)
-
-[IRS Migration Data](https://www.irs.gov/statistics/soi-tax-stats-migration-data)
 
 [Flow Maps Article example](https://community.esri.com/t5/applications-prototype-lab-blog/distributive-flow-maps-for-pro/ba-p/903862)
 
@@ -23,5 +34,3 @@
 [UN International Migrant data](https://www.un.org/development/desa/pd/content/international-migrant-stock)
 
 [Migration Data Portal](https://www.migrationdataportal.org/regional-data-overview/migration-data-northern-america)
-
-[Census State to State Migration Data](https://www.census.gov/data/tables/time-series/demo/geographic-mobility/state-to-state-migration.html)
