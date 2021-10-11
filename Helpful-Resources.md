@@ -22,12 +22,12 @@
 
 * [Census Map example](https://flowsmapper.geo.census.gov/map.html)
 
-* 
+* [Flow Maps Article example](https://community.esri.com/t5/applications-prototype-lab-blog/distributive-flow-maps-for-pro/ba-p/903862)
+
+* [Migration data example for making maps](https://urbanobservatory.maps.arcgis.com/apps/Cascade/index.html?appid=832d059f4cf4495995a38d2c0ac69731)
+
+## Other Resources: 
 [Migration Data Hub](https://www.migrationpolicy.org/programs/migration-data-hub)
-
-[Flow Maps Article example](https://community.esri.com/t5/applications-prototype-lab-blog/distributive-flow-maps-for-pro/ba-p/903862)
-
-[Migration data example for making maps](https://urbanobservatory.maps.arcgis.com/apps/Cascade/index.html?appid=832d059f4cf4495995a38d2c0ac69731)
 
 ["Esri" a product that can be used for GIS maps](https://www.esri.com/en-us/home)
 
