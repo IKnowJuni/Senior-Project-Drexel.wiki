@@ -2,7 +2,7 @@
 
 * [United Van Lines](https://www.unitedvanlines.com/newsroom/movers-study-2020)
 
-* [Atlas Van Lines](https://www.atlasvanlines.com/migration-patterns/archives)
+* [Atlas Van Lines](https://www.atlasvanlines.com/migration-patterns)
 
 * [northAmerican Moving Services](https://www.northamerican.com/moving-resources)
 
