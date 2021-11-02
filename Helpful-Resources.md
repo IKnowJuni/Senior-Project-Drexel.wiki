@@ -35,7 +35,7 @@
 
 [Migration Data Portal](https://www.migrationdataportal.org/regional-data-overview/migration-data-northern-america)
 
-
+[Scrapping Example](https://github.com/jayrav13/bls_local_area_unemployment)
 
 
 Poverty level
