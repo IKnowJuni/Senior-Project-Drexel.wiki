@@ -40,10 +40,26 @@
 
 Poverty level
 
-census data: poverty level https://www.census.gov/data/tables/2021/demo/income-poverty/p60-273.html
+census data:
+ https://www.census.gov/data/tables/2021/demo/income-poverty/p60-273.html
 
-PovertyUSA https://www.povertyusa.org/data/2019/CA/los-angeles-county
+PovertyUSA 
+https://www.povertyusa.org/data/2019/CA/los-angeles-county
 
-Index Mundi https://www.indexmundi.com/facts/united-states/quick-facts/all-counties/percent-of-people-of-all-ages-in-poverty
+Index Mundi 
+https://www.indexmundi.com/facts/united-states/quick-facts/all-counties/percent-of-people-of-all-ages-in-poverty
 
-talk poverty https://talkpoverty.org/poverty/
+talk poverty 
+https://talkpoverty.org/poverty/
+
+
+Crime rate:
+https://www.statista.com/statistics/200445/reported-violent-crime-rate-in-the-us-states/
+https://www.statista.com/topics/1750/violent-crime-in-the-us/#dossierKeyfigures
+https://worldpopulationreview.com/state-rankings/gun-violence-by-state
+
+companies:
+https://www.statista.com/statistics/303696/us-fortune-500-companies-by-state/
+
+cost of living:
+https://meric.mo.gov/data/cost-living-data-series
