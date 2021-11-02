@@ -34,3 +34,16 @@
 [UN International Migrant data](https://www.un.org/development/desa/pd/content/international-migrant-stock)
 
 [Migration Data Portal](https://www.migrationdataportal.org/regional-data-overview/migration-data-northern-america)
+
+
+
+
+Poverty level
+
+census data: poverty level https://www.census.gov/data/tables/2021/demo/income-poverty/p60-273.html
+
+PovertyUSA https://www.povertyusa.org/data/2019/CA/los-angeles-county
+
+Index Mundi https://www.indexmundi.com/facts/united-states/quick-facts/all-counties/percent-of-people-of-all-ages-in-poverty
+
+talk poverty https://talkpoverty.org/poverty/
