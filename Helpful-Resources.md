@@ -63,3 +63,13 @@ https://www.statista.com/statistics/303696/us-fortune-500-companies-by-state/
 
 cost of living:
 https://meric.mo.gov/data/cost-living-data-series
+
+
+# State to State Data:
+Get data from 2015 to 2019 for all the states
+
+* [Poverty](https://talkpoverty.org/poverty/?filter_year=2015&filter_indicator=poverty)
+
+* [Unemployment](https://talkpoverty.org/poverty/?filter_year=2015&filter_indicator=unemployment)
+
+* [Median Household Income](https://fred.stlouisfed.org/release/tables?eid=259515&rid=249)
