@@ -68,6 +68,9 @@ https://meric.mo.gov/data/cost-living-data-series
 
 * [Poverty & Median Income] (https://www.census.gov/programs-surveys/saipe/data/datasets.2015.List_1743592724.html)
 
+# County to County Unemployment Rate Data:
+
+* [Unemployment Rate] (https://www.bls.gov/lau/#tables)
 
 # State to State Data:
 Get data from 2015 to 2019 for all the states
